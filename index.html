@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+    integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>TO DO APP</title>
+    <link rel="icon" href="./assets/images.png">
+</head>
+
+<body class=" font-sans px-[5px] mb-2 bg-[#020411]">
+  <header class="  mx-auto">
+    <div class="container mx-auto  shadow-2xl   border border-indigo-500  rounded-3xl max-w-4xl min-h-[200px]  mt-10  pb-4">
+      <h1 class="text-blue-600 text-3xl  uppercase flex flex-col justify-center items-center font-sans font-bold pt-5 ">Make Your Daily Tasks Here
+      </h1>
+      <!-- to dp lis -->
+      <form action="POST" id="toDoFormId">
+        <div class=" flex gap-3 mt-5">
+          <input class="bg-indigo-200 relative text-gray-800 outline-0 w-[700px] flex-wrap mx-auto h-10 ml-5 pl-2 rounded-md "
+            id="toDoInputId" type="text" name="toDoName" required placeholder="Go To Work----">
+          <button type="submit" class="bg-indigo-400 text-black px-3 mr-5 rounded-md   md:w-20 hover:bg-gray-500"
+            id="addbtn"><i class="ri-add-large-fill"></i></button>
+        </div>
+      </form>
+      
+      <div class="note grid grid-cols-1  md:grid-cols-2 lg:grid-cols-3">
+        <div class="relative   shadow-lg  text-black border-1 border-dashed border-black h-30  hover:shadow-white rounded-md ml-5 pl-2 mt-5 mr-5 pt-2">
+
+      </div>
+    </div>
+  </header>
+  <script src="script.js"></script>
+</body>
+
+</html>
